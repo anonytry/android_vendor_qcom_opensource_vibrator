@@ -94,6 +94,7 @@ public:
     int on(int32_t timeoutMs);
     int off();
     bool mDetected;
+    bool mIsLdo;
 
     ndk::ScopedAStatus getCapabilities(int32_t* _aidl_return);
     ndk::ScopedAStatus perform(Effect effect, EffectStrength es,
@@ -101,6 +102,7 @@ public:
                                int32_t* _aidl_return);
     ndk::ScopedAStatus getSupportedEffects(std::vector<Effect>* _aidl_return);
     ndk::ScopedAStatus setAmplitude(float amplitude);
+
 private:
     bool mSupportAmplitude;
     bool mSupportEffects;
