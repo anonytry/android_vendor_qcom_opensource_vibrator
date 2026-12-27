@@ -33,6 +33,8 @@
  * IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
+#include <memory>
+#include <memory>
 #include <errno.h>
 #include <log/log.h>
 #include <string>
